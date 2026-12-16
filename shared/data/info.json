@@ -1,0 +1,85 @@
+{
+  "longitude": 74.3570592,
+  "input_id": "c4e14ff6-4b73-4863-a356-0168b76c6724",
+  "link": "https://www.google.com/maps/place/Babar+Law+Associates/data=!4m7!3m6!1s0x39190549ecfbf75d:0x421c96d18d430d69!8m2!3d31.556269!4d74.3570592!16s%2Fg%2F11rglrq0_t!19sChIJXff77EkFGTkRaQ1DjdGWHEI?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4763848332613455209",
+  "title": "Babar Law Associates",
+  "categories": [
+    "Criminal justice attorney"
+  ],
+  "category": "Criminal justice attorney",
+  "address": "H944+GR3 Babar Law Associates, Larex Colony Garhi Shahu, Lahore, Pakistan",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 300 4163535",
+  "plus_code": "",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.556269,
+  "longtitude": 74.3570592,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39190549ecfbf75d:0x421c96d18d430d69",
+  "street_view_url": "",
+  "place_id": "ChIJXff77EkFGTkRaQ1DjdGWHEI",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Babar Law Associates (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Larex Colony Garhi Shahu",
+    "street": "H944+GR3",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Babar Chheena",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVyeiOWDqGGuC0uTJ3FvO9HyyvU3vnHmVVhoTDwwEFkfp3uba9X=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Criminal Lawyer",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdD79Gt6lbt4QTSwFlJ4tyvTQURF_UbbDRmRHkpCDm8O2wb1HBNVLbfZWUeCurLFyDImuNEUtsvfLw9mW3eiiL9abBnoKP809CFxzWgUO8vZQTxrg72IwSBz2-diGw0NdWxiRSI=k-no"
+      ],
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURweWVQTER3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106450393917138345127/reviews?hl=en-US",
+      "posted_at_unix_micros": 1692883294520166,
+      "updated_at_unix_micros": 1692883327824075,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Criminal Lawyer",
+      "text_translated": "",
+      "published_at": "2023-08-24T13:21:34.520166Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
